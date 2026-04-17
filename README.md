@@ -73,7 +73,7 @@ openclaw agents add history-expert
 3. 优先提示风险，不做无脑多头
 4. 最终结论必须给出清晰的仓位参考和情绪纪律提示
 
-## 作者
+## 作者 X @bitfunx
 基于OpenClaw框架，参考@yiqifacai 实战设计整理
 
 ## License
